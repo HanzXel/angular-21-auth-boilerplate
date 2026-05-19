@@ -1,10 +1,12 @@
-﻿import { NgModule, APP_INITIALIZER } from '@angular/core';
+import { NgModule, APP_INITIALIZER } from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
 import { ReactiveFormsModule } from '@angular/forms';
 import { HttpClientModule, HTTP_INTERCEPTORS } from '@angular/common/http';
 
-// used to create fake backend
-import { fakeBackendProvider } from './_helpers';
+// ─── Fake Backend ──────────────────────────────────────────────────
+// STAGE A (local testing): uncomment the import and fakeBackendProvider below
+// STAGE B (production):    leave them commented out
+// import { fakeBackendProvider } from './_helpers';
 
 import { AppRoutingModule } from './app-routing.module';
 import { JwtInterceptor, ErrorInterceptor, appInitializer } from './_helpers';
@@ -30,8 +32,9 @@ import { HomeComponent } from './home';
         { provide: HTTP_INTERCEPTORS, useClass: JwtInterceptor, multi: true },
         { provide: HTTP_INTERCEPTORS, useClass: ErrorInterceptor, multi: true },
 
-        // provider used to create fake backend
-        fakeBackendProvider
+        // ─── Fake Backend ──────────────────────────────────────────
+        // STAGE A only — comment out for production (Stage B)
+        // fakeBackendProvider
     ],
     bootstrap: [AppComponent]
 })
