@@ -3,11 +3,9 @@
 A full-featured Angular authentication frontend with JWT, refresh tokens, email verification, role-based access control, and an admin panel.
 
 ## Live URLs
-- **Frontend:** https://your-frontend.onrender.com
-- **Backend API:** https://your-backend.onrender.com
-- **Swagger Docs:** https://your-backend.onrender.com/api-docs
-
-> Update the URLs above after deployment.
+- **Frontend:** https://angular-21-auth-boilerplate-av85.onrender.com
+- **Backend API:** https://node-ts-mysql-api.onrender.com
+- **Swagger Docs:** https://node-ts-mysql-api.onrender.com/api-docs
 
 ## Features
 - User registration with email verification
